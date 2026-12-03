@@ -1,5 +1,5 @@
 ---
-title: "透明报告：为什么我的blog有书写错误，以及截至当前使用AI的博客文章列表"
+title: "Transparency report: Why my blog includes typos, and list of blogs with(out) AI contents."
 date: 2026-12-02 19:40:00 +0800
 tags: [meta, transparency]
 description: >-
